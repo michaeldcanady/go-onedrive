@@ -11,9 +11,9 @@
       "integrity": "sha256:34cd20ddd57ab8cc11cba8af7cc21314fbb28855d4dca50168f9a9bae2de51a7"
     },
     "ghcr.io/guiyomh/features/just:0": {
-      "version": "0.1.0",
-      "resolved": "ghcr.io/guiyomh/features/just@sha256:8311dff976bd153a54a879021353a7e149963e580022b25af49c45cfc5f13bec",
-      "integrity": "sha256:8311dff976bd153a54a879021353a7e149963e580022b25af49c45cfc5f13bec"
+      "version": "0.2.2",
+      "resolved": "ghcr.io/guiyomh/features/just@sha256:b2f10ad684eaf56e806e8a3c3608ae2e53f949321acd3fcf3920f6543027788c",
+      "integrity": "sha256:b2f10ad684eaf56e806e8a3c3608ae2e53f949321acd3fcf3920f6543027788c"
     },
     "ghcr.io/stu-bell/devcontainer-features/gemini-cli:0": {
       "version": "0.1.7",
